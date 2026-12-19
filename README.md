@@ -1,4 +1,4 @@
-## Hongwei Wang (Frank) [![Blog](https://img.shields.io/badge/Blog-frank--whw.com-2F80ED?style=flat-square)](https://frank-whw.com) 👋 
+## Hongwei Wang (Frank) [![Blog](https://img.shields.io/badge/Blog-frank--whw.com-2F80ED?style=flat-square)](https://frank-whw.com/?utm_source=github&utm_medium=readme) 👋 
 
 **Data Science @ ECNU · AI Systems Intern @ SII SysLab**
 
